@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Resume</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="m-0 p-0 bg-[#1e1e1e] font-sans text-[#a0a0a0] leading-relaxed">
+    <div id="main-container" class="grid grid-cols-1 lg:grid-cols-[350px_1fr] max-w-7xl mx-auto gap-8 my-10 p-4">
+
+        <div id="sidebar" class="lg:h-[120vh] sm:h-[90vh] bg-[#2a2a2a] border border-[#3a3a3a] px-5 py-8 rounded-xl">
+            <div id="profile" class="text-center">
+                <div class="flex justify-center my-5">
+                    <img src="./passport.jpeg" alt="Profile Image" class="h-[120px] w-[120px] rounded-full border border-[#3a3a3a]">
+                </div>
+                <h2 class="text-center text-[#e0e0e0] font-bold text-2xl">Shivam Sharma</h2>
+                <p class="text-center bg-[#1e1e1e] text-[#ffbf00] border border-[#3a3a3a] text-lg rounded-2xl inline-block px-4 py-2 mt-3">Frontend Developer</p>
+            </div>
+            
+            <div id="contact" class="mt-8 border-t-2 border-[#3a3a3a] pt-5">
+                <div id="email" class="mb-3">
+                    <h3 class="font-bold text-sm text-[#a0a0a0]">Email</h3>
+                    <a href="mailto:sharma.shivam2384@gmail.com" class="text-white font-medium break-words">sharma.shivam2384@gmail.com</a>
+                </div>
+                <div id="phone" class="mb-3">
+                    <h3 class="font-bold text-sm text-[#a0a0a0]">Phone</h3>
+                    <a href="tel:6397410143" class="text-white font-medium">6397410143</a>
+                </div>
+                <div id="location">
+                    <h3 class="font-bold text-sm text-[#a0a0a0]">Location</h3>
+                    <p class="text-white font-medium">Mohiuddinput, Meerut</p>
+                </div>
+            </div>
+            
+            <div id="social" class="mt-8 border-t-2 border-[#3a3a3a] pt-5 flex justify-around">
+                <a href="https://github.com/ShivamVashish">
+                    <img src="https://simpleicons.org/icons/github.svg" class="h-10 w-10 filter invert-[.7] grayscale transition-all duration-300 hover:filter-none">
+                </a>
+                <a href="https://www.linkedin.com/in/shivam-sharma-782917247/">
+                    <img src="./linkedin-svgrepo-com.svg" class="h-10 w-10 filter invert-[.7] grayscale transition-all duration-300 hover:filter-none">
+                </a>
+                <a href="https://x.com/ShivamS99113067">
+                    <img src="https://simpleicons.org/icons/x.svg" class="h-10 w-10 filter invert-[.7] grayscale transition-all duration-300 hover:filter-none">
+                </a>
+            </div>
+        </div>
+        
+        <div id="main-content" class="bg-[#2a2a2a] border border-[#3a3a3a] rounded-xl p-6 md:p-10">
+            
+            <div id="navigation" class="border-b-2 border-[#a0a0a0]">
+                <nav class="py-5 flex flex-wrap justify-end gap-5 text-xl font-medium text-[#a0a0a0]">
+                    <a href="#aboutme" class="text-[#ffbf00] transition-colors duration-200">About</a>
+                    <a href="#skills" class="hover:text-[#ffbf00] transition-colors duration-200">Skills</a>
+                    <a href="#education" class="hover:text-[#ffbf00] transition-colors duration-200">Education</a>
+                    <a href="#project" class="hover:text-[#ffbf00] transition-colors duration-200">Project
+                    <a href="#contact" class="hover:text-[#ffbf00] transition-colors duration-200">Contact</a>
+                </nav>
+            </div>
+            
+            <div id="aboutme" class="mt-8">
+                <h2 class="text-2xl font-bold text-[#e0e0e0] mb-2">About Me</h2>
+                <div id="line" class="w-16 h-1 bg-[#ffbf00] mb-4"></div>
+                <p class="text-justify text-lg">
+                    I am a creative and professional Frontend Developer with a keen eye for detail and a love for building beautiful, functional, and user-friendly web experiences. My journey in web development is driven by a desire to turn complex problems into simple, elegant solutions. I specialize in modern web technologies and am always eager to learn and adapt to the ever-evolving digital landscape.
+                </p>
+            </div>
+            
+            <div id="skills" class="mt-8">
+                <h2 class="text-2xl font-bold text-[#e0e0e0] mb-2">Skills</h2>
+                <div id="line" class="w-16 h-1 bg-[#ffbf00] mb-4"></div>
+                <div id="grid-container" class="grid grid-cols-[repeat(auto-fit,minmax(120px,1fr))] gap-8 mt-6">
+                    <div class="p-4 bg-[#1e1e1e] rounded-xl border border-[#3a3a3a] flex items-center flex-col transition-all duration-300 hover:scale-110">
+                        <a href="https://github.com/ShivamVashish/HTML">
+                            <img src="https://simpleicons.org/icons/html5.svg" class="h-12 w-12" style="filter: invert(75%) sepia(50%) saturate(1000%) hue-rotate(350deg) brightness(110%) contrast(101%);">
+                        </a>
+                        <h3 class="mt-3 font-bold">HTML5</h3>
+                    </div>
+                    <div class="p-4 bg-[#1e1e1e] rounded-xl border border-[#3a3a3a] flex items-center flex-col transition-all duration-300 hover:scale-110">
+                        <a href="https://github.com/ShivamVashish/CSS">
+                            <img src="https://simpleicons.org/icons/css.svg" class="h-12 w-12" style="filter: invert(75%) sepia(50%) saturate(1000%) hue-rotate(350deg) brightness(110%) contrast(101%);">
+                        </a>
+                        <h3 class="mt-3 font-bold">CSS3</h3>
+                    </div>
+                    <div class="p-4 bg-[#1e1e1e] rounded-xl border border-[#3a3a3a] flex items-center flex-col transition-all duration-300 hover:scale-110">
+                        <a href="https://github.com/ShivamVashish/JavaScript-Course-Advanced">
+                            <img src="https://simpleicons.org/icons/javascript.svg" class="h-12 w-12" style="filter: invert(75%) sepia(50%) saturate(1000%) hue-rotate(350deg) brightness(110%) contrast(101%);">
+                        </a>
+                        <h3 class="mt-3 font-bold">JavaScript</h3>
+                    </div>
+                    <div class="p-4 bg-[#1e1e1e] rounded-xl border border-[#3a3a3a] flex items-center flex-col transition-all duration-300 hover:scale-110">
+                        <a href="https://github.com/ShivamVashish/React-JS">
+                            <img src="https://simpleicons.org/icons/react.svg" class="h-12 w-12" style="filter: invert(75%) sepia(50%) saturate(1000%) hue-rotate(350deg) brightness(110%) contrast(101%);">
+                        </a>
+                        <h3 class="mt-3 font-bold">React</h3>
+                    </div>
+                    <div class="p-4 bg-[#1e1e1e] rounded-xl border border-[#3a3a3a] flex items-center flex-col transition-all duration-300 hover:scale-110">
+                        <a href="https://github.com/ShivamVashish/Git-learning">
+                            <img src="https://simpleicons.org/icons/git.svg" class="h-12 w-12" style="filter: invert(75%) sepia(50%) saturate(1000%) hue-rotate(350deg) brightness(110%) contrast(101%);">
+                        </a>
+                        <h3 class="mt-3 font-bold">Git & Github</h3>
+                    </div>
+                    <div class="p-4 bg-[#1e1e1e] rounded-xl border border-[#3a3a3a] flex items-center flex-col transition-all duration-300 hover:scale-110">
+                        <img src="https://simpleicons.org/icons/typescript.svg" class="h-12 w-12" style="filter: invert(75%) sepia(50%) saturate(1000%) hue-rotate(350deg) brightness(110%) contrast(101%);">
+                        <h3 class="mt-3 font-bold">TypeScript</h3>
+                    </div>
+                </div>
+            </div>
+            <div id="education" class="mt-6">
+                <h2 class="text-2xl font-bold text-[#e0e0e0] mb-2">Education</h2>
+                <div id="line" class="w-16 h-1 bg-[#ffbf00] mb-4"></div>
+                <div id="Edtech" class="relative">
+                    <div id="studySecond" class="mb-[20px] pl-[30px] relative">
+                        <div id="year" class="font-medium">2024-26</div>
+                        <h3 id="degree" class="font-bold text-[#e0e0e0] ">Master of Computer Application</h3>
+                        <p id="college">Dewan Institute of Management Studies, Meerut</p>
+                        <p id="work">Focused on Software Development,Web technologies.Completed a final year project on Building a responsive e-commerce plateform.</p>
+                        <div id="goal" class="h-[15px] w-[15px] rounded-full border-[3px] border-solid border-[#ffbf00] absolute top-1 left-0"></div>
+                    </div>
+                    <div id="studyfirst" class="mb-[20px] pl-[30px] relative">
+                        <div id="year" class="font-medium">2020-23</div>
+                        <h3 id="degree" class="text-[#e0e0e0] font-bold">Bachelor of Computer Application</h3>
+                        <p id="college">Shanti Niketan Group of Institution, Meerut</p>
+                        <p id="work">Focused on learning, Networking, Operating System ,DBMS.</p>
+                        <div id="goal" class="h-[15px] w-[15px] rounded-full border-[3px] border-solid border-[#ffbf00] absolute top-1 left-0" ></div>
+                    </div>
+                    <div id="liner" class="w-[2px0] absolute top-0 bottom-0 border-[2px] border-solid border-[#3a3a3a] left-[6px]"></div>
+                </div>
+            </div>
+            <div id="project">
+                <h2 class="text-2xl font-bold text-[#e0e0e0] mb-2">Project</h2>
+                <div id="line" class="w-16 h-1 bg-[#ffbf00] mb-4"></div>
+                <div id="project-container" class="grid grid-cols-2 gap-[25px]">
+                    <div id="project">
+                        <img src="">
+                        <div id="card">
+                            <h3>Calculator</h3>
+                            <p>Perform a all mathmatical operation</p>
+                            <div>
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>Javascript</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="project"></div>
+                    <div id="project"></div>
+                    <div id="project"></div>
+                </div>
+            </div>
+            <div id="contact"></div>
+        </div>
+    </div>
+</body>
+</html>
